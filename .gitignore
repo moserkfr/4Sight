@@ -1,0 +1,11 @@
+# personal data: never commit faces or encodings
+static/student_images/
+data/encodings/
+data/attendance.xlsx
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
